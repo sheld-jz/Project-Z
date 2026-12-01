@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102633">
-  <meta name="description" content="Project-Z Construction Services in Bacolor, Pampanga. Residential design, construction, renovation, and consultancy. From your lot to your home.">
+  <meta name="description" content="Project-Z Construction Services in Bacolor, Pampanga. Residential design and build from planning to turnover. Nationwide design and construction across Central Luzon.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Project-Z Construction Services | Design. Build. Consultancy.">
   <meta property="og:description" content="From your lot to your home. Explore actual Project-Z work and get in touch about your next project.">
-  <meta property="og:image" content="assets/hero-renovation.webp">
+  <meta property="og:image" content="assets/bacolor-bungalow-exterior.webp">
   <title>Project-Z Construction Services — From Your Lot to Your Home</title>
   <link rel="icon" href="assets/project-z-logo.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@
     .hero-actions{display:flex;flex-wrap:wrap;gap:11px}
     .hero-visual{position:relative;min-height:0;width:100%;max-width:560px;margin-inline:auto}
     .hero-photo{position:relative;width:100%;height:auto;margin:0;background:#e2e4e5;box-shadow:0 22px 54px rgba(18,35,46,.12)}
-    .hero-photo img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+    .hero-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
     .hero-photo-caption{display:block;position:static;max-width:none;padding:15px 19px;border-left:5px solid var(--orange);background:var(--navy);color:white;font-size:12px;font-weight:800;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;text-align:left}
     .scope-strip{background:var(--navy);color:#e5eff3}
     .scope-inner{display:grid;grid-template-columns:repeat(3,1fr)}
@@ -104,6 +104,11 @@
     .photo-tile:hover img{transform:scale(1.045)}
     .photo-tile:focus-visible{outline-offset:2px;z-index:1}
     .case-thumbnails .photo-tile{height:126px}
+    .case-thumbnails.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .case-layout+.case-layout{margin-top:30px}
+    .case-layout-alt .case-photo{order:2}
+    .case-layout-alt .case-story{order:1}
+    .case-credit{border-top:1px solid var(--line);padding-top:15px;margin:0 0 25px;color:#36566a;font-size:14px;font-weight:800;line-height:1.6}
     .more-work{padding:120px 0 130px;background:var(--navy);color:white}
     .more-work .work-top{margin-bottom:45px}
     .more-work .eyebrow{color:#b9cdd6}
@@ -123,7 +128,6 @@
     .gallery-caption{margin-top:15px}
     .gallery-caption strong{display:block;font:800 18px/1.4 'Manrope',sans-serif;letter-spacing:-.03em}
     .gallery-caption span{color:#a4bfcc;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-    .work-note{border-top:1px solid #3a5260;margin-top:60px;padding-top:22px;color:#a3bdc9;font-size:14px;line-height:1.7}
     .services{padding:130px 0 125px;background:white}
     .services-header{display:grid;grid-template-columns:1.2fr .8fr;gap:10%;align-items:end;margin-bottom:58px}
     .services-header .eyebrow{margin-bottom:25px}
@@ -219,6 +223,23 @@
     .faq-item summary:after{content:"+";position:absolute;right:4px;top:21px;color:var(--orange);font-size:25px;font-weight:400}
     .faq-item[open] summary:after{content:"−"}
     .faq-item p{font-size:16px;line-height:1.85;color:#63737d;margin:0 25px 23px 0}
+    .meeting{background:#eaf0f2;padding:110px 0}
+    .meeting-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:9%;align-items:start}
+    .meeting-intro .eyebrow{margin-bottom:25px;color:#547080}
+    .meeting-intro h2{margin-bottom:23px}
+    .meeting-intro p{font-size:17px;color:#566d79;line-height:1.9;max-width:465px}
+    .meeting-benefits{margin:30px 0 0;padding:24px 0 0;border-top:1px solid #bfd0d9;list-style:none;display:grid;gap:13px}
+    .meeting-benefits li{display:flex;align-items:start;gap:11px;font-size:15px;color:#425e6b;font-weight:700}
+    .meeting-benefits li:before{content:"✓";width:20px;height:20px;flex:none;display:grid;place-items:center;background:var(--navy);color:white;font-size:12px;line-height:1}
+    .meeting-panel{background:white;padding:44px;box-shadow:0 16px 42px rgba(15,43,58,.07)}
+    .meeting-panel h3{font-size:28px;color:var(--navy);margin-bottom:10px}
+    .meeting-panel>p{font-size:15px;color:#60727a;line-height:1.8;margin-bottom:28px}
+    .meeting-panel .btn{width:100%;margin-top:4px}
+    .meeting-result{margin-top:22px;padding:21px;background:#edf3f5;border:1px solid #cddce3}
+    .meeting-result h4{font-size:21px;color:var(--navy);margin-bottom:8px}
+    .meeting-result p{font-size:14px;line-height:1.65;color:#506773;margin-bottom:14px}
+    .meeting-result .btn{width:auto;margin-top:0}
+    .meeting-result .message-actions{margin-top:12px}
     .planner-progress{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 26px;padding:0;list-style:none}
     .planner-progress li{border-top:3px solid #d6e2e8;padding-top:9px;font-size:13px;font-weight:800;color:#81939d}
     .planner-progress li[aria-current="step"]{border-color:var(--orange);color:var(--navy)}
@@ -246,11 +267,21 @@
     @media(max-width:1080px){.hero-visual{min-height:0}.hero-photo{width:100%;height:auto}}
     @media(max-width:850px){
       .hero-visual{width:min(560px,100%)}
+      .case-layout-alt .case-photo,.case-layout-alt .case-story{order:initial}
+      .meeting{padding:87px 0}
+      .meeting-layout{grid-template-columns:1fr;gap:30px}
       .gallery-item:nth-child(2),.gallery-item:nth-child(3){margin-top:0}
       .gallery .photo-tile,.gallery-item:nth-child(2) .photo-tile,.gallery-item:nth-child(3) .photo-tile{height:315px}
     }
     @media(max-width:600px){
       .hero-photo-caption{position:static;max-width:none;padding:12px 15px;font-size:11px;line-height:1.5;letter-spacing:.04em}
+      .case-layout+.case-layout{margin-top:22px}
+      .case-thumbnails.two .photo-tile{height:115px}
+      .meeting{padding:74px 0}
+      .meeting-intro p{font-size:16px}
+      .meeting-panel{padding:30px 21px}
+      .meeting-panel h3{font-size:25px}
+      .meeting-result .message-actions a,.meeting-result .message-actions button{width:100%;text-align:center}
       .gallery .photo-tile,.gallery-item:nth-child(2) .photo-tile,.gallery-item:nth-child(3) .photo-tile{height:295px}
       .gallery.filtered .photo-tile{height:280px}
     }
@@ -262,7 +293,7 @@
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Project-Z Construction Services home"><img src="assets/project-z-logo.webp" class="brand-logo" width="55" height="55" alt="Project-Z logo"><span class="brand-word">PROJECT<span class="z">-Z</span><small>Construction Services</small></span></a>
       <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-controls="site-nav" aria-expanded="false"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
-      <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Our Work</a><a href="#services">Services</a><a href="#faq">FAQs</a><a class="nav-button" href="#contact">Plan Your Project</a></nav>
+      <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Our Work</a><a href="#services">Services</a><a href="#faq">FAQs</a><a class="nav-button" href="#contact">Build your project</a></nav>
     </div>
   </header>
   <main>
@@ -270,12 +301,12 @@
       <div class="container hero-inner">
         <div class="hero-content">
           <div class="eyebrow">Design · Build · Consultancy</div>
-          <h1>Spaces made<br>to <span class="accent">live</span><br>better.</h1>
-          <p class="hero-description">From your lot to your home. A practical, creative approach to residential design, construction, and renovation—built around the people who use the space.</p>
-          <div class="hero-actions"><a class="btn btn-orange" href="#work">Explore Our Work</a><a class="btn btn-line" href="#contact">Get in Touch</a></div>
+          <h1>From your lot<br>to your <span class="accent">home.</span></h1>
+          <p class="hero-description">Residential design and build, from the first conversation to the finished space. Project-Z brings planning, engineering, and construction together—with design services nationwide and construction across Central Luzon.</p>
+          <div class="hero-actions"><a class="btn btn-orange" href="#work">See Our Projects</a><a class="btn btn-line" href="#meeting">Request a Meeting</a></div>
         </div>
         <div class="hero-visual">
-          <figure class="hero-photo"><img src="assets/hero-renovation.webp" width="1080" height="1080" alt="Actual completed Project-Z residential renovation living area"><figcaption class="hero-photo-caption">Completed residential renovation · Angeles City</figcaption></figure>
+          <figure class="hero-photo"><img src="assets/bacolor-bungalow-exterior.webp" width="1226" height="866" alt="Bacolor bungalow exterior photographed at the project site"><figcaption class="hero-photo-caption">Bacolor bungalow · Residential design &amp; build by Project-Z</figcaption></figure>
         </div>
       </div>
     </section>
@@ -286,20 +317,35 @@
     </div></div>
     <section class="intro" id="about">
       <div class="container intro-layout">
-        <div><div class="eyebrow">Who we are</div><h2 class="section-title">We see the potential in every space.</h2></div>
-        <div class="intro-right"><p>Project-Z Construction Services is a Bacolor-based design, build, and consultancy business focused on helping clients bring residential and interior spaces to life.</p><p>Whether it's a new home, a renovation, or a space that needs a better plan, the work starts by understanding what matters most to you—then connecting the design and technical details to the finished result.</p><div class="intro-phrase">Planning the process <span>•</span> Building dreams</div></div>
+        <div><div class="eyebrow">Who we are</div><h2 class="section-title">One team from planning to turnover.</h2></div>
+        <div class="intro-right"><p>Project-Z is a design-and-build team based in Bacolor, Pampanga. Our architects and engineers work with you on the layout, budget, and construction details, then coordinate with the people building your home.</p><p>We offer residential design nationwide and residential construction across Central Luzon. Whether you're starting with a vacant lot or improving an existing space, we help connect the plan to the work on site.</p><div class="intro-phrase">Planning the process <span>•</span> Building dreams</div></div>
       </div>
     </section>
     <section class="work" id="work">
       <div class="container">
-        <div class="work-top"><div><div class="eyebrow">Actual work, real details</div><h2 class="section-title">See the work<br>behind the words.</h2></div><p>Explore selected images provided by Project-Z, with a focus on completed spaces and the details that make them work.</p></div>
+        <div class="work-top"><div><div class="eyebrow">Real projects, real progress</div><h2 class="section-title">From new builds<br>to finished spaces.</h2></div><p>See how Project-Z's work takes shape—from a bungalow under construction in Bacolor to a completed renovation in Angeles City.</p></div>
         <div class="case-layout">
+          <div class="case-photo"><img src="assets/bacolor-bungalow-exterior.webp" width="1226" height="866" alt="Exterior of the Bacolor bungalow residential design-and-build project"><span class="case-photo-tag">Bacolor, Pampanga · Residential build</span></div>
+          <div class="case-story">
+            <span class="kicker">Featured design &amp; build</span>
+            <h3>A bungalow built from the ground up.</h3>
+            <div class="case-tags"><span>Bacolor</span><span>Residential</span><span>Design &amp; Build</span></div>
+            <p>From construction work on site to the bungalow's exterior taking shape, these real photographs show the progress behind a new home.</p>
+            <div class="case-credit">Designed and built by Project-Z Construction Services</div>
+            <div class="case-thumbnails two">
+              <button class="photo-tile" data-lightbox-src="assets/bacolor-bungalow-construction.webp" data-lightbox-caption="Bacolor bungalow · Construction-stage exterior" aria-label="View Bacolor bungalow construction-stage photo"><img src="assets/bacolor-bungalow-construction.webp" loading="lazy" width="1169" height="867" alt="Bacolor bungalow under construction, showing scaffolding and exterior finishing work"></button>
+              <button class="photo-tile" data-lightbox-src="assets/bacolor-bungalow-finishing.webp" data-lightbox-caption="Bacolor bungalow · Exterior finishing work" aria-label="View Bacolor bungalow exterior finishing photo"><img src="assets/bacolor-bungalow-finishing.webp" loading="lazy" width="1223" height="867" alt="Bacolor bungalow exterior as finishing work progresses"></button>
+            </div>
+          </div>
+        </div>
+        <div class="case-layout case-layout-alt">
           <div class="case-photo"><img src="assets/renovation-living.webp" width="1080" height="1080" alt="Completed living area in Project-Z's residential renovation"><span class="case-photo-tag">Actual Project Photography</span></div>
           <div class="case-story">
             <span class="kicker">Featured completed project</span>
             <h3>Two-storey residential renovation.</h3>
             <div class="case-tags"><span>Angeles City</span><span>Residential</span><span>Completed</span></div>
             <p>A look inside a finished residential renovation—from the living spaces to the bedrooms and smaller details that bring a home together.</p>
+            <div class="case-credit">Design by Symetrika · Built by Project-Z</div>
             <div class="case-thumbnails">
               <button class="photo-tile" data-lightbox-src="assets/renovation-bedroom.webp" data-lightbox-caption="Bedroom · Two-storey residential renovation, Angeles City" aria-label="View bedroom photograph"><img src="assets/renovation-bedroom.webp" loading="lazy" width="1080" height="1080" alt="Completed bedroom"></button>
               <button class="photo-tile" data-lightbox-src="assets/renovation-bath.webp" data-lightbox-caption="Bathroom · Two-storey residential renovation, Angeles City" aria-label="View bathroom photograph"><img src="assets/renovation-bath.webp" loading="lazy" width="1080" height="1080" alt="Completed bathroom"></button>
@@ -311,9 +357,12 @@
     </section>
     <section class="more-work" id="gallery">
       <div class="container">
-        <div class="work-top"><div><div class="eyebrow">A closer look</div><h2 class="section-title">In the details.</h2></div><p>Actual interior images from Project-Z's portfolio—places made for everyday use.</p></div>
-        <div class="gallery-controls" role="group" aria-label="Filter project photos"><button class="gallery-filter" data-filter="all" aria-pressed="true">All Spaces</button><button class="gallery-filter" data-filter="residential" aria-pressed="false">Residential</button><button class="gallery-filter" data-filter="commercial" aria-pressed="false">Commercial</button></div>
+        <div class="work-top"><div><div class="eyebrow">A closer look</div><h2 class="section-title">Every stage.<br>Every detail.</h2></div><p>Explore the bungalow exterior and construction progress alongside finished interiors from Project-Z's portfolio.</p></div>
+        <div class="gallery-controls" role="group" aria-label="Filter project photos"><button class="gallery-filter" data-filter="all" aria-pressed="true">All Photos</button><button class="gallery-filter" data-filter="build" aria-pressed="false">New Builds</button><button class="gallery-filter" data-filter="residential" aria-pressed="false">Renovation</button><button class="gallery-filter" data-filter="commercial" aria-pressed="false">Commercial</button></div>
         <div class="gallery" id="filter-gallery">
+          <div class="gallery-item" data-category="build"><button class="photo-tile" data-lightbox-src="assets/bacolor-bungalow-exterior.webp" data-lightbox-caption="Bacolor bungalow · Residential design and build by Project-Z" aria-label="View Bacolor bungalow exterior"><img src="assets/bacolor-bungalow-exterior.webp" loading="lazy" width="1226" height="866" alt="Bacolor bungalow exterior photographed on site"></button><div class="gallery-caption"><strong>Bacolor bungalow</strong><span>Residential design &amp; build</span></div></div>
+          <div class="gallery-item" data-category="build"><button class="photo-tile" data-lightbox-src="assets/bacolor-bungalow-construction.webp" data-lightbox-caption="Bacolor bungalow · Construction progress" aria-label="View bungalow construction progress"><img src="assets/bacolor-bungalow-construction.webp" loading="lazy" width="1169" height="867" alt="Bacolor bungalow construction-stage photograph"></button><div class="gallery-caption"><strong>During construction</strong><span>Bacolor bungalow</span></div></div>
+          <div class="gallery-item" data-category="build"><button class="photo-tile" data-lightbox-src="assets/bacolor-bungalow-finishing.webp" data-lightbox-caption="Bacolor bungalow · Exterior finishing work" aria-label="View bungalow exterior finishing"><img src="assets/bacolor-bungalow-finishing.webp" loading="lazy" width="1223" height="867" alt="Bacolor bungalow finishing-stage exterior"></button><div class="gallery-caption"><strong>Exterior finishing</strong><span>Bacolor bungalow</span></div></div>
           <div class="gallery-item" data-category="residential"><button class="photo-tile" data-lightbox-src="assets/hero-renovation.webp" data-lightbox-caption="Living area · Residential renovation, Angeles City" aria-label="View renovated living room photograph"><img src="assets/hero-renovation.webp" loading="lazy" width="1080" height="1080" alt="Actual residential renovation living area"></button><div class="gallery-caption"><strong>Residential living</strong><span>Angeles City renovation</span></div></div>
           <div class="gallery-item" data-category="commercial"><button class="photo-tile" data-lightbox-src="assets/commercial-actual.webp" data-lightbox-caption="Commercial interior · Actual Project-Z site photographs" aria-label="View commercial interior photographs"><img src="assets/commercial-actual.webp" loading="lazy" width="1600" height="900" alt="Actual commercial interior provided by Project-Z"></button><div class="gallery-caption"><strong>Commercial interior</strong><span>Actual site imagery</span></div></div>
           <div class="gallery-item" data-category="residential"><button class="photo-tile" data-lightbox-src="assets/renovation-bedroom.webp" data-lightbox-caption="Bedroom · Residential renovation, Angeles City" aria-label="View bedroom renovation photograph"><img src="assets/renovation-bedroom.webp" loading="lazy" width="1080" height="1080" alt="Actual completed renovated bedroom"></button><div class="gallery-caption"><strong>Residential details</strong><span>Completed renovation</span></div></div>
@@ -321,8 +370,7 @@
           <div class="gallery-item" data-category="residential"><button class="photo-tile" data-lightbox-src="assets/renovation-bath.webp" data-lightbox-caption="Bathroom · Residential renovation, Angeles City" aria-label="View finished bathroom photograph"><img src="assets/renovation-bath.webp" loading="lazy" width="1080" height="1080" alt="Actual completed bathroom"></button><div class="gallery-caption"><strong>Bathroom finishes</strong><span>Completed renovation</span></div></div>
           <div class="gallery-item" data-category="residential"><button class="photo-tile" data-lightbox-src="assets/renovation-living.webp" data-lightbox-caption="Living area · Residential renovation, Angeles City" aria-label="View a second living room photograph"><img src="assets/renovation-living.webp" loading="lazy" width="1080" height="1080" alt="Completed residential living area"></button><div class="gallery-caption"><strong>Living details</strong><span>Angeles City renovation</span></div></div>
         </div>
-        <p class="gallery-status" id="gallery-status" role="status">Showing all 6 photos.</p>
-        <div class="work-note">All photography shown here comes from the Project-Z images supplied for this website. No AI-generated website images or fictional project names have been added.</div>
+        <p class="gallery-status" id="gallery-status" role="status">Showing all 9 photos.</p>
       </div>
     </section>
     <section class="services" id="services">
@@ -357,6 +405,45 @@
           <details class="faq-item"><summary>Can I inquire if I only have an idea?</summary><p>Yes—you can send an initial inquiry describing what you hope to create. Project-Z can then discuss which information or plans are needed to move forward; any consultation arrangements are subject to confirmation.</p></details>
           <details class="faq-item"><summary>Can I request design work without construction?</summary><p>Project-Z lists architectural design, 3D rendering, and related consultancy among its services. Select “Design / plans only” in the project brief to ask about the scope that suits you.</p></details>
           <details class="faq-item"><summary>Does this site give an instant construction price?</summary><p>No. A reliable quote needs project-specific requirements and review by the team. The project brief prepares the details for an inquiry; it is not an automated price estimate or confirmed booking.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="meeting" id="meeting">
+      <div class="container meeting-layout">
+        <div class="meeting-intro">
+          <div class="eyebrow">Start the conversation</div>
+          <h2 class="section-title">Let's plan your next step.</h2>
+          <p>Have a lot or an idea for a home? Share a few essentials and a preferred meeting time. Project-Z can then discuss the right next step for your design or construction project.</p>
+          <ul class="meeting-benefits"><li>Tell us where and what you want to build</li><li>Suggest a convenient time to talk</li><li>Discuss scope and availability with the team</li></ul>
+        </div>
+        <div class="meeting-panel">
+          <h3>Request a planning meeting.</h3>
+          <p>A shorter first step for homeowners. A meeting time is a preference, not a confirmed booking.</p>
+          <!-- Add a verified form endpoint in data-endpoint to enable direct submission and confirmed receipt. -->
+          <form id="meeting-form" data-endpoint="">
+            <div class="field-grid">
+              <div class="field"><label for="meeting-name">Full name *</label><input id="meeting-name" name="name" autocomplete="name" maxlength="100" placeholder="Your name" required></div>
+              <div class="field"><label for="meeting-phone">Contact number *</label><input id="meeting-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="09xx xxx xxxx" required></div>
+            </div>
+            <div class="field-grid">
+              <div class="field"><label for="meeting-town">Project town / city *</label><input id="meeting-town" name="town" maxlength="140" placeholder="e.g. Bacolor, Pampanga" required></div>
+              <div class="field"><label for="meeting-type">Project type *</label><select id="meeting-type" name="project_type" required><option value="" selected disabled>Choose a project type</option><option>New home design &amp; build</option><option>Residential construction</option><option>Home renovation</option><option>Design / plans only</option><option>Consultancy</option><option>Other / not sure yet</option></select></div>
+            </div>
+            <div class="field-grid">
+              <div class="field"><label for="meeting-date">Preferred meeting date *</label><input id="meeting-date" name="preferred_date" type="date" required></div>
+              <div class="field"><label for="meeting-time">Preferred time *</label><select id="meeting-time" name="preferred_time" required><option value="" selected disabled>Choose a time window</option><option>Morning · 9 AM–12 PM</option><option>Afternoon · 1 PM–5 PM</option><option>Flexible / please coordinate</option></select></div>
+            </div>
+            <div class="field"><label for="meeting-email-address">Email address (optional)</label><input id="meeting-email-address" name="email" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com"></div>
+            <button id="meeting-submit" type="submit" class="btn btn-orange">Prepare Meeting Email</button>
+            <p class="form-fineprint" id="meeting-fineprint">Your details are not sent yet. After preparing the request, open the email draft and press Send in your mail app. Project-Z will confirm any meeting arrangement directly.</p>
+          </form>
+          <div class="meeting-result" id="meeting-result" hidden aria-live="polite">
+            <h4 id="meeting-result-title">Your meeting request is ready.</h4>
+            <p id="meeting-result-text">Open the email draft below and send it to Project-Z. Preparing the draft does not submit or confirm a meeting.</p>
+            <div class="message-actions" id="meeting-message-actions"><a id="meeting-email-draft" href="mailto:projectzcons@gmail.com">Open Email Draft</a><button type="button" id="meeting-copy">Copy Request</button></div>
+            <p id="meeting-copy-status" class="copy-status" role="status"></p>
+          </div>
+          <p class="form-fineprint">Need to describe rooms, lot size, or budget? <a href="#contact" style="text-decoration:underline;color:#1b5c7c;font-weight:800">Build a detailed project brief</a> below.</p>
         </div>
       </div>
     </section>
@@ -405,7 +492,7 @@
     <div class="container">
       <div class="footer-top">
         <div><a href="#top" class="brand"><img src="assets/project-z-logo.webp" class="brand-logo" width="55" height="55" alt=""><span class="brand-word">PROJECT<span class="z">-Z</span><small>Construction Services</small></span></a><p class="footer-description">Design. Build. Consultancy.<br>From your lot to your home.</p></div>
-        <div class="footer-links"><div><h4>Explore</h4><a href="#about">About</a><a href="#work">Our Work</a><a href="#services">Services</a><a href="#process">Process</a></div><div><h4>Contact</h4><a href="tel:+639366750632">0936 675 0632</a><a href="mailto:projectzcons@gmail.com">Email Us</a><a href="https://www.facebook.com/projectzcons" target="_blank" rel="noopener noreferrer">Facebook</a></div></div>
+        <div class="footer-links"><div><h4>Explore</h4><a href="#about">About</a><a href="#work">Our Work</a><a href="#services">Services</a><a href="#process">Process</a></div><div><h4>Contact</h4><a href="#meeting">Request a Meeting</a><a href="tel:+639366750632">0936 675 0632</a><a href="mailto:projectzcons@gmail.com">Email Us</a><a href="https://www.facebook.com/projectzcons" target="_blank" rel="noopener noreferrer">Facebook</a></div></div>
       </div>
       <div class="footer-bottom"><span>© <span id="year"></span> Project-Z Construction Services. All rights reserved.</span><span>Bacolor, Pampanga · Philippines</span></div>
     </div>
@@ -421,7 +508,7 @@
       nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu)});
       window.addEventListener('resize',function(){if(window.innerWidth>850)closeMenu()});
       var gallery=document.getElementById('filter-gallery');var galleryStatus=document.getElementById('gallery-status');var galleryItems=Array.from(gallery.querySelectorAll('.gallery-item'));
-      document.querySelectorAll('.gallery-filter').forEach(function(button){button.addEventListener('click',function(){var category=button.getAttribute('data-filter');var count=0;galleryItems.forEach(function(item){var visible=category==='all'||item.getAttribute('data-category')===category;item.hidden=!visible;if(visible)count++});gallery.classList.toggle('filtered',category!=='all');document.querySelectorAll('.gallery-filter').forEach(function(b){b.setAttribute('aria-pressed',String(b===button))});galleryStatus.textContent='Showing '+count+' '+(count===1?'photo':'photos')+(category==='all'?'.':' in '+category+'.')})});
+      document.querySelectorAll('.gallery-filter').forEach(function(button){button.addEventListener('click',function(){var category=button.getAttribute('data-filter');var count=0;galleryItems.forEach(function(item){var visible=category==='all'||item.getAttribute('data-category')===category;item.hidden=!visible;if(visible)count++});gallery.classList.toggle('filtered',category!=='all');document.querySelectorAll('.gallery-filter').forEach(function(b){b.setAttribute('aria-pressed',String(b===button))});galleryStatus.textContent='Showing '+count+' '+(count===1?'photo':'photos')+(category==='all'?'.':' in '+button.textContent.trim()+'.')})});
       var dialog=document.getElementById('lightbox');var dialogImage=document.getElementById('lightbox-image');var dialogCaption=document.getElementById('lightbox-caption');var photoButtons=Array.from(document.querySelectorAll('[data-lightbox-src]'));var activeButton=null;
       function visiblePhotos(){return photoButtons.filter(function(btn){var card=btn.closest('.gallery-item');return !card||!card.hidden})}
       function displayPhoto(index){var candidates=visiblePhotos();var btn=candidates[(index+candidates.length)%candidates.length];activeButton=btn;dialogImage.src=btn.getAttribute('data-lightbox-src');dialogImage.alt=btn.querySelector('img').alt;dialogCaption.textContent=btn.getAttribute('data-lightbox-caption')||''}
@@ -433,6 +520,24 @@
       document.addEventListener('keydown',function(e){if(!dialog.open)return;if(e.key==='ArrowLeft'){e.preventDefault();changePhoto(-1)}else if(e.key==='ArrowRight'){e.preventDefault();changePhoto(1)}});
       dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});
       dialog.addEventListener('close',function(){dialogImage.removeAttribute('src')});
+      var meetingForm=document.getElementById('meeting-form');var meetingEndpoint=(meetingForm.getAttribute('data-endpoint')||'').trim();var meetingResult=document.getElementById('meeting-result');var meetingResultTitle=document.getElementById('meeting-result-title');var meetingResultText=document.getElementById('meeting-result-text');var meetingActions=document.getElementById('meeting-message-actions');var meetingSubmit=document.getElementById('meeting-submit');var meetingEmailDraft=document.getElementById('meeting-email-draft');var meetingCopyStatus=document.getElementById('meeting-copy-status');var meetingMessage='';
+      var meetingDate=document.getElementById('meeting-date');var today=new Date();meetingDate.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+      if(meetingEndpoint){meetingSubmit.textContent='Send Meeting Request';document.getElementById('meeting-fineprint').textContent='Your request is only confirmed as received after a successful submission. Meeting availability will be confirmed separately by Project-Z.'}
+      meetingForm.addEventListener('submit',async function(e){
+        e.preventDefault();if(!meetingForm.reportValidity())return;
+        var data=new FormData(meetingForm);function val(k){return String(data.get(k)||'').trim()||'Not provided'}
+        var subject='Planning meeting request - '+val('town');meetingMessage=['Hello Project-Z Construction Services,','','I would like to request a planning meeting.','','Name: '+val('name'),'Phone: '+val('phone'),'Email: '+val('email'),'Project town / city: '+val('town'),'Project type: '+val('project_type'),'Preferred date: '+val('preferred_date'),'Preferred time: '+val('preferred_time'),'','Please let me know your availability. Thank you!'].join('\n');
+        meetingEmailDraft.href='mailto:projectzcons@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(meetingMessage);
+        meetingResult.hidden=true;meetingCopyStatus.textContent='';meetingActions.hidden=false;
+        if(meetingEndpoint){
+          meetingSubmit.disabled=true;meetingSubmit.textContent='Sending request…';
+          try{var response=await fetch(meetingEndpoint,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!response.ok)throw Error('Submission not accepted');meetingResultTitle.textContent='Your request was received.';meetingResultText.textContent='Your meeting request was accepted by the contact service. Project-Z will reach out to discuss availability; your preferred time is not yet a confirmed booking.';meetingActions.hidden=true;meetingForm.reset()}
+          catch(err){meetingResultTitle.textContent='Automatic submission was not completed.';meetingResultText.textContent='We could not confirm delivery. Please use the email draft below to send your meeting request manually.'}
+          finally{meetingSubmit.disabled=false;meetingSubmit.textContent='Send Meeting Request'}
+        }else{meetingResultTitle.textContent='Your meeting request is ready.';meetingResultText.textContent='Please open the email draft and press Send in your mail app. Preparing this request does not send it or confirm a meeting.'}
+        meetingResult.hidden=false;meetingResult.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'});
+      });
+      document.getElementById('meeting-copy').addEventListener('click',async function(){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(meetingMessage)}else{var input=document.createElement('textarea');input.value=meetingMessage;input.style.position='fixed';input.style.opacity='0';document.body.appendChild(input);input.select();if(!document.execCommand('copy'))throw Error('Copy unavailable');input.remove()}meetingCopyStatus.textContent='Copied. Paste the request into an email or message.'}catch(err){meetingCopyStatus.textContent='Please use Open Email Draft to send your request.'}});
       var form=document.getElementById('inquiry-form');var result=document.getElementById('message-result');var msgText=document.getElementById('message-text');var emailDraft=document.getElementById('email-draft');var copyStatus=document.getElementById('copy-status');
       var steps=Array.from(form.querySelectorAll('.planner-step'));var stepLabels=Array.from(form.querySelectorAll('.planner-progress li'));var backButton=document.getElementById('planner-back');var nextButton=document.getElementById('planner-next');var submitButton=document.getElementById('planner-submit');var currentStep=0;
       function showStep(index){currentStep=index;steps.forEach(function(s,i){s.hidden=i!==index});stepLabels.forEach(function(label,i){if(i===index)label.setAttribute('aria-current','step');else label.removeAttribute('aria-current');label.classList.toggle('complete',i<index)});backButton.hidden=index===0;nextButton.hidden=index===steps.length-1;submitButton.hidden=index!==steps.length-1}
